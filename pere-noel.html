@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2NB8HME14B"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-2NB8HME14B');
+</script>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Conte Magique — La lettre de votre enfant au Père Noël</title>
+<meta name="description" content="Votre enfant écrit sa lettre au Père Noël, et reçoit en retour une réponse personnalisée et magique, rien que pour lui. Un souvenir de Noël à imprimer et à garder." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy-deep: #101b33;
+    --navy: #1b2a4a;
+    --navy-soft: #24365c;
+    --parchment: #fff8ec;
+    --gold: #e8b54d;
+    --gold-soft: #f3d38a;
+    --coral: #f2967b;
+    --holly: #2f6a4f;
+    --ink: #2a2a2a;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--parchment);
+    color: var(--ink);
+    font-family: 'Lora', serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    * { animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; transition-duration: 0.001ms !important; }
+  }
+
+  /* ---------- HERO ---------- */
+  .hero {
+    position: relative;
+    min-height: 92vh;
+    background: radial-gradient(ellipse at 50% -10%, var(--navy-soft), var(--navy-deep) 65%);
+    color: var(--parchment);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 40px 24px 80px;
+  }
+  .stars { position: absolute; inset: 0; pointer-events: none; }
+  .star {
+    position: absolute; width: 3px; height: 3px;
+    background: var(--gold-soft); border-radius: 50%;
+    opacity: 0.7; animation: twinkle 4s ease-in-out infinite;
+  }
+  @keyframes twinkle {
+    0%, 100% { opacity: 0.15; transform: scale(1); }
+    50% { opacity: 0.95; transform: scale(1.6); }
+  }
+  .moon {
+    position: absolute; top: 8%; right: 10%;
+    width: 90px; height: 90px; border-radius: 50%;
+    background: radial-gradient(circle at 35% 35%, var(--gold-soft), var(--gold) 70%);
+    box-shadow: 0 0 60px 10px rgba(232,181,77,0.35);
+  }
+  .eyebrow {
+    font-family: 'Inter', sans-serif; font-size: 13px; letter-spacing: 0.18em;
+    text-transform: uppercase; color: var(--gold-soft); margin-bottom: 18px; z-index: 2;
+  }
+  h1.title {
+    font-family: 'Fredoka', sans-serif; font-weight: 700;
+    font-size: clamp(36px, 5.6vw, 64px); line-height: 1.05;
+    margin: 0 0 20px; z-index: 2; max-width: 820px;
+  }
+  h1.title span { color: var(--gold); }
+  .subtitle {
+    font-family: 'Lora', serif; font-style: italic;
+    font-size: clamp(17px, 2vw, 21px); color: #d8e0f0;
+    max-width: 580px; margin: 0 0 40px; z-index: 2;
+  }
+  .cta-scroll {
+    font-family: 'Inter', sans-serif; font-weight: 600; font-size: 16px;
+    background: var(--gold); color: var(--navy-deep); border: none;
+    padding: 16px 34px; border-radius: 100px; cursor: pointer; z-index: 2;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+    box-shadow: 0 10px 30px -8px rgba(232,181,77,0.5);
+  }
+  .cta-scroll:hover { transform: translateY(-2px); box-shadow: 0 14px 34px -6px rgba(232,181,77,0.6); }
+  .cta-scroll:focus-visible { outline: 3px solid var(--parchment); outline-offset: 3px; }
+
+  /* ---------- FORM SECTION ---------- */
+  .workshop { max-width: 640px; margin: -60px auto 0; padding: 0 20px 90px; position: relative; z-index: 3; }
+  .card { background: #fff; border-radius: 20px; box-shadow: 0 30px 60px -25px rgba(16,27,51,0.35); padding: 40px 36px; position: relative; overflow: hidden; }
+  .card::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 6px;
+    background: linear-gradient(90deg, var(--holly) 0 33%, #fff 33% 50%, var(--coral) 50% 83%, #fff 83% 100%); }
+  .card h2 { font-family: 'Fredoka', sans-serif; font-size: 26px; color: var(--navy-deep); margin: 8px 0 6px; }
+  .card p.helper { font-family: 'Inter', sans-serif; font-size: 14px; color: #6b7280; margin: 0 0 28px; }
+  label {
+    display: block; font-family: 'Inter', sans-serif; font-weight: 600; font-size: 13px;
+    color: var(--navy); margin-bottom: 6px; margin-top: 20px;
+  }
+  label:first-of-type { margin-top: 0; }
+  label .opt { font-weight: 400; color: #9a9587; }
+  input, select, textarea {
+    width: 100%; font-family: 'Inter', sans-serif; font-size: 15px;
+    padding: 13px 14px; border-radius: 10px; border: 1.5px solid #e3e1d8;
+    background: #fbfaf6; color: var(--ink);
+  }
+  textarea { font-family: 'Lora', serif; resize: vertical; min-height: 66px; }
+  input:focus, select:focus, textarea:focus, button:focus-visible {
+    outline: none; border-color: var(--gold); box-shadow: 0 0 0 3px rgba(232,181,77,0.25);
+  }
+  .age-row { display: flex; gap: 10px; flex-wrap: wrap; }
+  .age-row button {
+    flex: 1; min-width: 72px; font-family: 'Inter', sans-serif; font-weight: 600; font-size: 14px;
+    padding: 10px 0; border-radius: 10px; border: 1.5px solid #e3e1d8;
+    background: #fbfaf6; color: var(--navy); cursor: pointer; transition: all 0.15s ease;
+  }
+  .age-row button.active { background: var(--navy-deep); border-color: var(--navy-deep); color: var(--gold-soft); }
+  .submit-btn {
+    width: 100%; margin-top: 30px; font-family: 'Inter', sans-serif; font-weight: 600; font-size: 16px;
+    background: var(--holly); color: #fff; border: none; padding: 16px; border-radius: 100px;
+    cursor: pointer; transition: transform 0.15s ease;
+  }
+  .submit-btn:hover:not(:disabled) { transform: translateY(-1px); }
+  .submit-btn:disabled { opacity: 0.55; cursor: default; }
+  .spam-note { font-family: 'Inter', sans-serif; font-size: 12px; color: #9a9587; text-align: center; margin-top: 14px; line-height: 1.5; }
+  .error-msg { font-family: 'Inter', sans-serif; font-size: 13px; color: #b3432f; margin-top: 14px; display: none; }
+
+  /* ---------- how it works ---------- */
+  .how { max-width: 820px; margin: 0 auto; padding: 10px 20px 80px; }
+  .how h2 { font-family: 'Fredoka', sans-serif; text-align: center; color: var(--navy-deep); font-size: 28px; margin: 0 0 30px; }
+  .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  @media (max-width: 720px) { .steps { grid-template-columns: 1fr; } }
+  .step { background: #fff; border: 1px solid #ece7d8; border-radius: 16px; padding: 24px; text-align: center; }
+  .step .ic { font-size: 30px; }
+  .step h3 { font-family: 'Fredoka', sans-serif; color: var(--navy-deep); font-size: 18px; margin: 12px 0 8px; }
+  .step p { font-family: 'Inter', sans-serif; font-size: 14px; color: #6b7280; margin: 0; line-height: 1.55; }
+
+  /* ---------- letters reveal ---------- */
+  .lettres-wrap { max-width: 900px; margin: 0 auto; padding: 60px 20px 90px; }
+  .lettres-head { text-align: center; margin-bottom: 30px; }
+  .lettres-head .eyebrow { color: var(--gold); }
+  .lettres-head h2 { font-family: 'Fredoka', sans-serif; color: var(--navy-deep); font-size: clamp(26px, 4vw, 34px); margin: 6px 0 10px; }
+  .lettres-head p { font-family: 'Inter', sans-serif; color: #6b7280; font-size: 14px; }
+  .lettres-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+  @media (max-width: 780px) { .lettres-grid { grid-template-columns: 1fr; } }
+  .lettre { background: #fffdf7; border: 1px solid #ece7d8; border-radius: 16px; padding: 30px 28px;
+    box-shadow: 0 24px 50px -30px rgba(16,27,51,0.4); white-space: pre-wrap;
+    font-family: 'Lora', serif; font-size: 16px; line-height: 1.75; color: #3a3a3a; }
+  .lettre.enfant { background: repeating-linear-gradient(180deg, transparent 0 31px, #efe7d4 31px 32px), #fffdf7; }
+  .lettre .ruban { display: inline-block; font-family: 'Inter', sans-serif; font-weight: 600; font-size: 11.5px;
+    letter-spacing: 0.1em; text-transform: uppercase; padding: 5px 12px; border-radius: 100px; margin-bottom: 14px; }
+  .lettre.enfant .ruban { background: #eaf1ec; color: var(--holly); }
+  .lettre.noel .ruban { background: #fbeecb; color: #8a6a1f; }
+
+  /* ---------- FOOTER ---------- */
+  footer { text-align: center; padding: 30px 20px 40px; font-family: 'Inter', sans-serif; font-size: 12px; color: #9a9587; }
+  footer a { color: #9a9587; }
+</style>
+</head>
+<body>
+
+<div id="app-main">
+  <section class="hero">
+    <div class="moon" aria-hidden="true"></div>
+    <div class="stars" id="stars" aria-hidden="true"></div>
+    <p class="eyebrow">Conte Magique · Édition de Noël</p>
+    <h1 class="title">La lettre de votre enfant <span>au Père Noël</span></h1>
+    <p class="subtitle">Votre enfant raconte ses souhaits. En retour, le Père Noël lui écrit une réponse rien que pour lui, qui l'appelle par son prénom. Un souvenir à imprimer et à garder.</p>
+    <button class="cta-scroll" onclick="document.getElementById('workshop-anchor').scrollIntoView({behavior:'smooth'})">
+      Écrire sa lettre
+    </button>
+  </section>
+
+  <div class="workshop" id="workshop-anchor">
+    <div class="card">
+      <h2>L'atelier du Père Noël</h2>
+      <p class="helper">Remplissez avec votre enfant. Les deux lettres s'affichent tout de suite après, et vous arrivent par email.</p>
+
+      <form id="noel-form">
+        <label for="childName">Prénom de l'enfant</label>
+        <input type="text" id="childName" required placeholder="Ex. Louna" maxlength="60" />
+
+        <label>Âge</label>
+        <div class="age-row" id="age-row">
+          <button type="button" data-age="2 à 3 ans">2-3 ans</button>
+          <button type="button" data-age="4 à 5 ans">4-5 ans</button>
+          <button type="button" data-age="6 à 7 ans">6-7 ans</button>
+          <button type="button" data-age="8 à 10 ans">8-10 ans</button>
+          <button type="button" data-age="11 ans ou plus">11 ans +</button>
+        </div>
+        <input type="hidden" id="age" required />
+
+        <label for="souhaits">Ce qu'il aimerait pour Noël</label>
+        <textarea id="souhaits" placeholder="Ex. : une trottinette, des feutres, et voir ses cousins…"></textarea>
+
+        <label for="fierte">Une fierté ou une bonne action de l'année <span class="opt">(le Père Noël en parlera)</span></label>
+        <textarea id="fierte" placeholder="Ex. : il a appris à nager et aide souvent sa petite sœur…"></textarea>
+
+        <label for="mot">Un petit mot au Père Noël <span class="opt">(facultatif)</span></label>
+        <textarea id="mot" placeholder="Ex. : j'espère que tu vas bien, et les rennes aussi !"></textarea>
+
+        <label for="parentEmail">Votre email <span class="opt">(pour recevoir les lettres)</span></label>
+        <input type="email" id="parentEmail" required placeholder="vous@email.com" />
+
+        <button type="submit" class="submit-btn" id="submit-btn">Recevoir les lettres — 4,99 €</button>
+        <p class="spam-note">Paiement sécurisé. Les lettres s'affichent tout de suite et arrivent par email.<br>Pensez à vérifier vos spams si vous ne les voyez pas.</p>
+        <p class="error-msg" id="error-msg"></p>
+      </form>
+    </div>
+  </div>
+
+  <div class="how">
+    <h2>Comment ça marche</h2>
+    <div class="steps">
+      <div class="step"><div class="ic">✍️</div><h3>Votre enfant raconte</h3><p>Son prénom, son âge, ses souhaits et une fierté de l'année. Vous remplissez ensemble.</p></div>
+      <div class="step"><div class="ic">✨</div><h3>La magie opère</h3><p>Sa lettre est joliment mise en forme, et le Père Noël lui écrit une réponse personnalisée.</p></div>
+      <div class="step"><div class="ic">🎄</div><h3>Vous gardez le souvenir</h3><p>Les deux lettres s'affichent et arrivent par email. À imprimer et à glisser sous le sapin.</p></div>
+    </div>
+  </div>
+
+  <footer>© <span id="year"></span> Conte Magique — Studio Impulsion · <a href="/">Accueil</a></footer>
+</div>
+
+<!-- Zone des lettres (après paiement) -->
+<div class="lettres-wrap" id="lettresZone" style="display:none;">
+  <div class="lettres-head">
+    <p class="eyebrow">✨ La magie est arrivée</p>
+    <h2 id="lettresTitre">Les lettres de votre enfant</h2>
+    <p>Une copie vient aussi de vous être envoyée par email, à garder précieusement.</p>
+  </div>
+  <div class="lettres-grid">
+    <div class="lettre enfant">
+      <span class="ruban">✉️ La lettre au Père Noël</span>
+      <div id="lettreEnfant">Préparation…</div>
+    </div>
+    <div class="lettre noel">
+      <span class="ruban">✨ La réponse du Père Noël</span>
+      <div id="reponseNoel">Préparation…</div>
+    </div>
+  </div>
+</div>
+
+<script>
+  // ---------- CONFIG ----------
+  const WORKER_URL = "https://conte-magique-noel.dni-business44.workers.dev"; // ← URL du mini-worker des lettres
+  const STRIPE_LINK_NOEL = "https://buy.stripe.com/7sY6oz6kGfuK6ba1LkdZ60j"; // ← lien de paiement Stripe du produit "Lettre au Père Noël"
+
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // ---------- Starfield ----------
+  const starsContainer = document.getElementById('stars');
+  if (starsContainer) {
+    for (let i = 0; i < 60; i++) {
+      const s = document.createElement('div');
+      s.className = 'star';
+      s.style.left = Math.random() * 100 + '%';
+      s.style.top = Math.random() * 100 + '%';
+      s.style.animationDelay = (Math.random() * 4) + 's';
+      starsContainer.appendChild(s);
+    }
+  }
+
+  // ---------- Age selector ----------
+  const ageRow = document.getElementById('age-row');
+  const ageInput = document.getElementById('age');
+  if (ageRow) {
+    ageRow.addEventListener('click', (e) => {
+      const btn = e.target.closest('button');
+      if (!btn) return;
+      [...ageRow.children].forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      ageInput.value = btn.dataset.age;
+    });
+  }
+
+  // ---------- Form -> paiement ----------
+  const form = document.getElementById('noel-form');
+  const submitBtn = document.getElementById('submit-btn');
+  const errorMsg = document.getElementById('error-msg');
+
+  if (form) {
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      errorMsg.style.display = 'none';
+      const prenom = document.getElementById('childName').value.trim();
+      const age = ageInput.value;
+      const souhaits = document.getElementById('souhaits').value.trim();
+      const fierte = document.getElementById('fierte').value.trim();
+      const mot = document.getElementById('mot').value.trim();
+      const email = document.getElementById('parentEmail').value.trim();
+
+      if (!prenom) { errorMsg.textContent = "Merci d'indiquer le prénom de l'enfant."; errorMsg.style.display = 'block'; return; }
+      if (!age) { errorMsg.textContent = "Merci de choisir l'âge de l'enfant."; errorMsg.style.display = 'block'; return; }
+      if (!email || !email.includes('@')) { errorMsg.textContent = "Merci d'indiquer votre email pour recevoir les lettres."; errorMsg.style.display = 'block'; return; }
+
+      try { localStorage.setItem('cm_noel', JSON.stringify({prenom, age, souhaits, fierte, mot, email})); } catch(_){}
+
+      if (STRIPE_LINK_NOEL.includes("REMPLACER")) {
+        errorMsg.textContent = "Le paiement n'est pas encore configuré (lien Stripe à renseigner). Les réponses sont bien enregistrées pour le test.";
+        errorMsg.style.display = 'block';
+        return;
+      }
+      window.location.href = STRIPE_LINK_NOEL;
+    });
+  }
+
+  // ---------- Après paiement : .../pere-noel.html?paye=ok&session_id=... ----------
+  (async function afficherLettres(){
+    const params = new URLSearchParams(location.search);
+    if (params.get('paye') !== 'ok') return;
+    const session = params.get('session_id');
+    document.getElementById('app-main').style.display = 'none';
+    const zone = document.getElementById('lettresZone');
+    const elEnfant = document.getElementById('lettreEnfant');
+    const elNoel = document.getElementById('reponseNoel');
+    zone.style.display = 'block';
+
+    let rep = {};
+    try { rep = JSON.parse(localStorage.getItem('cm_noel') || '{}'); } catch(_){}
+    if (rep.prenom) document.getElementById('lettresTitre').textContent = "Les lettres de " + rep.prenom;
+    elEnfant.textContent = "Le Père Noël prépare les lettres…";
+    elNoel.textContent = "Un instant…";
+
+    try {
+      const res = await fetch(WORKER_URL + "/pere-noel", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ session_id: session, prenom: rep.prenom, age: rep.age, souhaits: rep.souhaits, fierte: rep.fierte, mot: rep.mot, email: rep.email })
+      });
+      if (!res.ok) throw new Error();
+      const data = await res.json();
+      elEnfant.textContent = data.lettreEnfant || "Vos lettres arrivent par email.";
+      elNoel.textContent = data.reponsePereNoel || "La réponse du Père Noël vous arrive par email.";
+    } catch (e) {
+      elEnfant.textContent = "Votre paiement est bien reçu.";
+      elNoel.textContent = "Si les lettres ne s'affichent pas, vérifiez votre boîte email (et vos spams), ou écrivez-nous à contact@conte-magique.fr.";
+    }
+  })();
+</script>
+</body>
+</html>
